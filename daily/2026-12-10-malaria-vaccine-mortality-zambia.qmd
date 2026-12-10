@@ -1,0 +1,46 @@
+---
+title: "Malaria vaccination averted about one in eight child deaths in a Lancet evaluation, but the fourth dose is still missed"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-10"
+description: "A Lancet evaluation of the RTS,S malaria vaccine in Ghana, Kenya and Malawi found a 13% fall in deaths among eligible children, and we consider what the result means for Zambia, which uses the R21 vaccine."
+categories: [malaria, vaccines, zambia]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">13%</span><span class="lab">lower mortality among age-eligible children where RTS,S was introduced in Ghana, Kenya and Malawi (rate ratio 0.87)</span></div>
+<div class="stat"><span class="num">39.9%</span><span class="lab">coverage of the fourth dose in 2022, against 71.1% for the third dose</span></div>
+<div class="stat"><span class="num">634,000</span><span class="lab">estimated malaria deaths worldwide in 2025, of which 464,000 were in children under 5 years</span></div>
+</div>
+
+## What it is
+
+The RTS,S malaria vaccine lowered deaths from any cause other than injury by 13% among age-eligible children in Ghana, Kenya and Malawi, according to a four-year evaluation published in The Lancet (Mwapasa et al., 2026; World Health Organization [WHO], 2026c). Areas were randomly assigned to introduce the vaccine in 2019 or later, and the mortality rate ratio was 0.87 (95% confidence interval 0.77 to 0.97), which the authors describe as about one in eight deaths averted. This benefit appeared with moderate coverage, as 71.1% of children received a third dose and only 39.9% a fourth dose in 2022 (Mwapasa et al., 2026).
+
+## Why it matters
+
+Malaria caused an estimated 634,000 deaths worldwide in 2025, with children under 5 years accounting for 464,000 (WHO, 2026b). Funding of US$ 3.55 billion met only 38% of the need, while partial resistance to artemisinin-based treatment is now confirmed or suspected in 10 African countries, Zambia among them (WHO, 2026a, 2026b). Zambia launched the R21/Matrix-M vaccine on 27 October 2025, aiming first for more than 500,000 children aged 6 to 8 months in 83 districts, with five more districts planned for 2026 (UNICEF Zambia, 2025). The Lancet result comes from RTS,S, and the two products have not been compared head to head, so we should read it as a strong signal and not as a Zambian estimate (WHO, 2026c).
+
+## What to remember
+
+The fourth dose is the weak point, as it prolongs protection into the second year of life (WHO, 2026c) yet reached only about 40% of children, and Gavi states that countries must deliver all four doses consistently (Gavi, the Vaccine Alliance [Gavi], 2026). Zambia schedules that dose at 18 to 23 months (UNICEF Zambia, 2025), so its completion is the figure to watch in national programme data. Funding will also shape reach, as Gavi announced on 27 November 2026 an up to US$ 214 million grant from GiveWell which, if its Board approves it in December, would restore support to 85% of eligible populations in moderate and high transmission areas, against 70% under earlier constraints (Gavi, 2026). Vaccination works best within a comprehensive malaria control strategy (WHO, 2026c).
+
+## References
+
+::: {.references-list}
+
+Gavi, the Vaccine Alliance. (2026, November 27). *Major new funding announced for Gavi's malaria vaccine programme* [News release]. https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme
+
+Mwapasa, V., Asante, K. P., Milligan, P., Akech, S., Oduro, A., Mathanga, D. P., Fogelson, A., Kwambai, T. K., Hamel, M. J., Kapito-Tembo, A., Gyan, T., Westercamp, N., Okine, R. N. A., Moore, K. A., Pellaux-Furrer, E., Stanley, C. C., Ansong, D., Kariuki, S., Njuguna, P., ... Samuels, A. M. (2026). Impact of introducing RTS,S/AS01E malaria vaccine on mortality in young children in Ghana, Kenya, and Malawi: An observational evaluation of a cluster-randomised implementation programme. *The Lancet, 407*(10541), 1796-1808. https://doi.org/10.1016/S0140-6736(26)00248-5
+
+UNICEF Zambia. (2025, October 28). *Zambia launches malaria vaccine to protect over half million children* [Press release]. https://www.unicef.org/zambia/press-releases/zambia-launches-malaria-vaccine-protect-over-half-million-children
+
+World Health Organization. (2026a, December 9). *Malaria* [Fact sheet]. https://www.who.int/news-room/fact-sheets/detail/malaria
+
+World Health Organization. (2026b, December 9). *Malaria gains under pressure as disease changes and progress slows* [News release]. https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows
+
+World Health Organization. (2026c, December 9). *Malaria vaccines (RTS,S and R21)* [Questions and answers]. https://www.who.int/news-room/questions-and-answers/item/q-a-on-rts-s-malaria-vaccine
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
