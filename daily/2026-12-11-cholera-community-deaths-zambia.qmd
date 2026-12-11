@@ -1,0 +1,40 @@
+---
+title: "Cholera in Zambia: nearly half of the deaths occur in the community while vaccination begins"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-11"
+description: "Zambia has reported 4,103 cholera cases and 94 deaths since 28 July 2026, and we consider why community deaths and water access matter alongside the new vaccination campaign."
+categories: [cholera, vaccines, zambia]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">4,103</span><span class="lab">cholera cases and 94 deaths reported in Zambia from 28 July to 2 December 2026 (case fatality ratio 2.3%)</span></div>
+<div class="stat"><span class="num">46.8%</span><span class="lab">of those deaths (44 of 94) occurred in the community, outside a health facility</span></div>
+<div class="stat"><span class="num">33%</span><span class="lab">coverage reached in Mandevu, Lusaka, by 1 December in a reactive campaign launched on 30 November</span></div>
+</div>
+
+## What it is
+
+Zambia has recorded 4,103 cholera cases and 94 deaths across 33 districts in eight of its ten provinces since 28 July 2026, which gives a case fatality ratio of 2.3% (UNICEF Zambia, 2026). Of these cases, 560 were laboratory confirmed and 3,543 suspected, while the outbreak was formally declared on 30 September (UNICEF Zambia, 2026).
+
+## Why it matters
+
+The seven-day average of new cases fell by 31% between 19 November and 2 December, from 77 to 53 per day, yet the number of affected districts rose from 27 to 33 (UNICEF Zambia, 2026). The same report judges the risk of a severe 2026/27 season to remain high, as transmission began before the rains (UNICEF Zambia, 2026). The figure that concerns us most is that 44 of the 94 deaths (46.8%) occurred in the community, up from 44.0% on 19 November, which is why UNICEF is prioritising early case identification, referral and access to treatment (UNICEF Zambia, 2026). Cholera can be fatal within hours if untreated, whereas most infected people have no or mild symptoms and can be treated with oral rehydration solution, so starting treatment quickly is vital to save lives (World Health Organization [WHO], 2026).
+
+Vaccination has also started, as a reactive campaign opened in Mandevu on 30 November and had reached 134,456 people by 1 December (UNICEF Zambia, 2026). Of the 1.93 million doses requested on 13 November, 1,746,885 were approved for Lusaka and Mpulungu, with some consignments still pending (UNICEF Zambia, 2026).
+
+## What to remember
+
+Only one-dose regimens have been used since October 2022 because of a global shortage, and one dose gives good but shorter-term protection (WHO, 2026). Two doses protect an adult for at least 3 years, so vaccination should sit beside safe water, sanitation and hygiene, which WHO describes as essential to prevention (WHO, 2026). In Chaisa, a hotspot in Mandevu, a monitoring visit found public taps supplying water for only nine hours a day, with a charge of K1 per 20 litres that some households cannot afford (UNICEF Zambia, 2026). For clinicians and students, the practical message is early oral rehydration and prompt referral, and we should treat these figures as a snapshot that newer counts will have moved.
+
+## References
+
+::: {.references-list}
+
+UNICEF Zambia. (2026, December 2). *Zambia humanitarian flash update no. 2 (cholera outbreak), reporting period 17 November to 2 December 2026*. https://www.unicef.org/media/186921/file/Zambia-Humanitarian-Flash-Update-No.2-(Cholera-Outbreak),-2-December-2026.pdf
+
+World Health Organization. (2026, September 29). *Cholera* [Fact sheet]. https://www.who.int/news-room/fact-sheets/detail/cholera
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
