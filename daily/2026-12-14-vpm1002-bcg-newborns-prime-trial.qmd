@@ -1,0 +1,44 @@
+---
+title: "VPM1002 did not match BCG in African newborns, and the trial ended without a clear answer"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-14"
+description: "The phase 3 priMe study found that the recombinant vaccine VPM1002 did not show non-inferiority to BCG for preventing tuberculosis infection in newborns, although too few infections occurred for a firm comparison."
+categories: [tuberculosis, vaccines, immunology]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">6,940</span><span class="lab">newborns randomly assigned at 14 sites in sub-Saharan Africa</span></div>
+<div class="stat"><span class="num">5.3% v 4.3%</span><span class="lab">QuantiFERON conversion with VPM1002 against BCG (hazard ratio 1.23)</span></div>
+<div class="stat"><span class="num">334 of 632</span><span class="lab">infection events observed against the number planned</span></div>
+</div>
+
+## What it is
+
+VPM1002, a recombinant BCG vaccine, did not show non-inferiority to standard BCG for preventing *Mycobacterium tuberculosis* infection in newborns, according to the phase 3 priMe trial published in The Lancet Infectious Diseases in August 2026 (Nduba et al., 2026). Investigators randomly assigned 6,940 infants at fourteen sites in sub-Saharan Africa to one intradermal dose of either vaccine. Infection was defined as conversion of the QuantiFERON-TB Gold Plus interferon-γ release assay, which occurred in 184 of 3,471 infants (5.3%) given VPM1002 and 150 of 3,469 (4.3%) given BCG (Nduba et al., 2026). The hazard ratio was 1.23 (95% confidence interval 0.99 to 1.53), and the upper bound exceeded the pre-specified limit of 1.25.
+
+## Why it matters
+
+The result is a setback for the vaccine pipeline, yet it does not prove inferiority. Only 334 of the 632 planned infection events accrued, even after follow-up was extended to 48 months, and the trial stopped early in October 2024 (Nduba et al., 2026). The authors add that the assay result and confirmed tuberculosis did not agree, that household tuberculosis exposure was about 33% higher in the VPM1002 group, and that the effect of exposure on conversion was not constant over time (Nduba et al., 2026). Confirmed tuberculosis occurred in 18 infants given VPM1002 and six given BCG, while safety profiles were similar and no vaccine-related serious adverse events were reported (CIDRAP, n.d.; Nduba et al., 2026). The need remains large, as tuberculosis made an estimated 10.6 million people ill and killed 1.13 million in 2025, and Zambia had an estimated incidence of 283 per 100,000 population in 2023 (Centers for Disease Control and Prevention [CDC], 2025; World Health Organization [WHO], 2026).
+
+## What to remember
+
+A failed non-inferiority test differs from a demonstrated disadvantage, because with so few events the interval stayed wide enough to include no difference and a hazard of infection up to 53% higher. The authors argue that tuberculosis disease is the better endpoint for infant vaccine trials, although it needs larger populations and longer follow-up (CIDRAP, n.d.). For now VPM1002 remains investigational, and BCG remains the only tuberculosis vaccine in widespread use (Hoffman, 2026), which the WHO (2026) states prevents deaths from tuberculosis and protects children from serious forms of the disease.
+
+## References
+
+::: {.references-list}
+
+Centers for Disease Control and Prevention. (2025). *HIV and TB overview: Zambia*. https://www.cdc.gov/global-hiv-tb/php/where-we-work/zambia.html
+
+CIDRAP. (n.d.). *Novel TB vaccine candidate misses the mark in phase 3 trial in newborns*. https://www.cidrap.umn.edu/tuberculosis/novel-tb-vaccine-candidate-misses-mark-phase-3-trial-newborns
+
+Hoffman, M. (2026, August 24). VPM1002 fails to show noninferiority to BCG in tuberculosis prevention trial. *Contagion Live*. https://www.contagionlive.com/view/vpm1002-fails-noninferiority-bcg-tb-prevention
+
+Nduba, V., Mathebula, M., Nankabirwa, V., Dempster, M., Mhimbira, F., Sabi, I., Wajja, A., Cotton, M. F., Barnabas, S., Adegnika, A. A., Kaufmann, S. H. E., Brückner, S., May, M., Höß, C. W., Revathy, M., Niranjan, V., Bhargava, A., Gupta, M., Kapse, D., ... priMe Consortium. (2026). Comparison of VPM1002 with BCG in the prevention of tuberculosis in newborn infants: A multicentre, double-blind, randomised, phase 3, non-inferiority trial. *The Lancet Infectious Diseases*. Advance online publication. https://doi.org/10.1016/S1473-3099(26)00374-9
+
+World Health Organization. (2026, November 12). *Tuberculosis* [Fact sheet]. https://www.who.int/news-room/fact-sheets/detail/tuberculosis
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
