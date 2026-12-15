@@ -1,0 +1,40 @@
+---
+title: "Community groups matched facility care for HIV, diabetes and hypertension in East Africa"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-15"
+description: "The INTE-COMM trial in Uganda and Tanzania found that integrated care delivered in community groups gave outcomes similar to integrated care at the health facility for clinically stable adults."
+categories: [ncds, hiv, implementation-science]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">1,864</span><span class="lab">adults in 124 groups randomised at 14 primary care facilities in Uganda and Tanzania</span></div>
+<div class="stat"><span class="num">99.1% v 98.7%</span><span class="lab">viral suppression in people with HIV alone, community against facility care</span></div>
+<div class="stat"><span class="num">55.2% v 53.2%</span><span class="lab">blood pressure or glucose control, community against facility care</span></div>
+</div>
+
+## What it is
+
+Integrated care delivered in community groups produced outcomes similar to integrated care at the health facility for adults with HIV, diabetes or hypertension, according to the INTE-COMM trial published in The Lancet in March 2026 (Kasujja et al., 2026). The investigators enrolled clinically stable adults who had received care for at least six months and placed them in groups of 8 to 14, which gave 1,864 participants in 124 groups at 14 primary care facilities in Tanzania and Uganda. Groups were assigned equally to facility care or community care. In facility care, participants shared registration, staff, pharmacy and laboratory services, whereas in community care a nurse and a trained lay worker met each group once a month at a local focal point (Kasujja et al., 2026).
+
+## Why it matters
+
+Control of blood pressure or glucose at 12 months did not differ significantly between community and facility care, at 55.2% against 53.2% (adjusted risk difference 1.80 percentage points, 95% confidence interval -4.52 to 8.12; Kasujja et al., 2026). Among people with HIV alone, viral suppression reached 99.1% against 98.7%, which met the non-inferiority test. Each arm recorded seven deaths. The trial team states that clinically stable patients with chronic conditions can safely receive integrated care closer to home (London School of Hygiene & Tropical Medicine [LSHTM], 2026). The question is live for Zambia, as the published TASKPEN protocol describes a stepped-wedge trial in 12 urban facilities in Lusaka. It combines task-shifting with the use of HIV services as a platform for hypertension, diabetes and dyslipidaemia care (Herce et al., 2024).
+
+## What to remember
+
+The result applies to stable adults who were already in care and lived close enough to form groups, as 104 of the people screened could not be grouped, and the trial was open-label (Kasujja et al., 2026). Control of blood pressure or glucose reached only about half of participants in both arms. Moving care into the community therefore did not remove the gap in control. Zambia was not a trial site, so we should read the finding as support for testing community delivery locally, rather than as proof that it will work in every setting.
+
+## References
+
+::: {.references-list}
+
+Herce, M. E., Bosomprah, S., Masiye, F., Mweemba, O., Edwards, J. K., Mandyata, C., Siame, M., Mwila, C., Matenga, T., Frimpong, C., Mugala, A., Mbewe, P., Shankalala, P., Sichone, P., Kasenge, B., Chunga, L., Adams, R., Banda, B., Mwamba, D., ... Mutale, W. (2024). Evaluating a multifaceted implementation strategy and package of evidence-based interventions based on WHO PEN for people living with HIV and cardiometabolic conditions in Lusaka, Zambia: Protocol for the TASKPEN hybrid effectiveness-implementation stepped wedge cluster randomized trial. *Implementation Science Communications, 5*(1), Article 61. https://doi.org/10.1186/s43058-024-00601-z
+
+Kasujja, F. X., Aikaeli, F., Garrib, A., van Widenfelt, E., Namakoola, I., Kivuyo, S., Prior, J. A., Birungi, J., Moyo, F., Wang, D., Turyahabwe, S., Mutungi, G., Ssali, M. N., Ubuguyu, O. S., Watiti, S., Aboud, S., Van Hout, M. C., Gill, G., Sewankambo, N. K., ... RESPOND-AFRICA Group. (2026). Integrated community-based versus facility-based care for people with HIV, diabetes, and hypertension in sub-Saharan Africa (INTE-COMM): An open-label, multicountry, cluster-randomised trial. *The Lancet, 407*(10533), 1084-1094. https://doi.org/10.1016/S0140-6736(25)02641-8
+
+London School of Hygiene & Tropical Medicine. (2026, March 13). *Community-based integrated care for HIV, diabetes and hypertension safely expands access while easing pressure on health facilities in sub-Saharan Africa* [News release]. https://www.lshtm.ac.uk/newsevents/news/2026/community-based-integrated-care-hiv-diabetes-and-hypertension-safely-expands
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
