@@ -1,0 +1,40 @@
+---
+title: "Mpox vaccines reached Africa faster than they reached arms"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-16"
+description: "A continental review in BMJ Global Health found that only about one third of the 3.1 million mpox vaccine doses supplied to African countries had been administered by August 2025."
+categories: [mpox, vaccines, health-systems]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">3.1 million</span><span class="lab">mpox vaccine doses supplied to African countries by August 2025</span></div>
+<div class="stat"><span class="num">About 1 in 3</span><span class="lab">of those doses administered (33% in the review's country table)</span></div>
+<div class="stat"><span class="num">49,803</span><span class="lab">confirmed cases and 240 deaths in 28 countries, January 2024 to August 2025</span></div>
+</div>
+
+## What it is
+
+Only about one third of the mpox vaccine doses supplied to African countries by August 2025 had been given to people, according to a continental review of the first response year by authors from the Africa CDC and the WHO (Muteba et al., 2026). The analysis covered 28 African Union Member States from January 2024 to August 2025, during which they recorded 49,803 confirmed cases and 240 deaths, a case fatality ratio of 0.5%. Of the 3.1 million doses that arrived, the country table sums to 1,012,614 administered (33%), while the abstract gives 938,000 (32%), so we quote about one third.
+
+## Why it matters
+
+Self-reported vaccine acceptance among high-risk groups rose from 44% to 87% over the same period, so acceptance was not the main barrier the authors describe (Muteba et al., 2026). They link the low administration rate partly to delays in delivery and in the release of operational funds, and they name last-mile delivery as a persistent weakness. For Zambia, the paper's table lists 1,160 doses received and no administered figure. UNICEF Zambia (2025) reports an outbreak declared in October 2024 that had reached nine of ten provinces, with 378 cumulative confirmed cases and a case fatality ratio of 1.1% by December 2025, and notes that Zambia has isolated clade 1b and shares a porous border with the Democratic Republic of the Congo. Transmission continues, as the WHO (2026) counted 52,424 confirmed cases and 238 deaths across 35 African countries between 1 January 2025 and 16 August 2026. A Gavi-funded emergency mpox vaccine stockpile was launched in August 2026, and countries may request doses from September 2026 (WHO, 2026).
+
+## What to remember
+
+Doses supplied are not people protected, so we should track doses administered alongside doses delivered. The figures come from a descriptive review by authors from the coordinating agencies, which relies partly on self-reported data and cannot attribute every gain to the emergency declarations (Muteba et al., 2026). A blank administered cell for Zambia may reflect missing data rather than no use, and the review ends in August 2025. The WHO (2026) rates the global mpox risk as moderate and has extended its standing recommendations until August 2027, so the question of how vaccines reach arms remains open.
+
+## References
+
+::: {.references-list}
+
+Muteba, M. K., Mercy, K., Boum, Y., Dereje, N., Tegegne, M. A., Kabwe, P. C., Twyman, A., Atrah, Y. S., Gumede-Moeletsi, H. N., Ibeneme, C. U., Cho, W. N., Ambe, L., Njeba, B., Masina, J., Armachie, J., Diallo, M. S. K., Nsasiirwe, S., Mutombo, P., Bunyoga, D., ... Kaseya, J. (2026). Mpox in Africa: One year continental response outcomes and way forward. *BMJ Global Health, 11*(9), Article e023050. https://doi.org/10.1136/bmjgh-2025-023050
+
+UNICEF Zambia. (2025). *Zambia country office humanitarian situation report: 2025*. https://www.unicef.org/zambia/media/8501/file/End%20of%20Year%20SitRep-Dec-2025.pdf.pdf
+
+World Health Organization. (2026, September 14). *Mpox: Multi-country external situation report no. 69*. https://cdn.who.int/media/docs/default-source/_sage-2026/multi-country-outbreak-of-mpox--external-situation-report_69.pdf
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
