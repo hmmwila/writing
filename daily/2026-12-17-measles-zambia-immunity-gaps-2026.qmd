@@ -1,0 +1,42 @@
+---
+title: "Measles in Zambia in 2026 exposes immunity gaps and slow detection"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-17"
+description: "Zambia confirmed 119 measles cases among 700 suspected cases between January and June 2026, and 87.4% of the confirmed cases had an unknown or missing immunisation history."
+categories: [measles, vaccines, surveillance]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">119 of 700</span><span class="lab">suspected measles cases laboratory confirmed in Zambia, January to June 2026</span></div>
+<div class="stat"><span class="num">87.4%</span><span class="lab">of confirmed cases had an unknown or missing immunisation history</span></div>
+<div class="stat"><span class="num">76%</span><span class="lab">global second-dose measles coverage in 2024, against the 95% needed to stop transmission</span></div>
+</div>
+
+## What it is
+
+Zambia recorded 700 suspected measles cases between January and June 2026, of which 119 were laboratory confirmed, while Western Province carried the highest burden at 329 suspected cases (Zambia Monitor, 2026). The Ministry of Health reported 92 hospital admissions and four deaths. It also scheduled emergency measles-rubella campaigns for children aged 6 months to 9 years in five districts from 6 to 11 July 2026 (Zambia Monitor, 2026). Among the confirmed cases, 87.4% had an unknown or missing immunisation history, which the ministry described as evidence of significant immunity gaps in the affected communities.
+
+## Why it matters
+
+The WHO (2025) estimated that only 84% of children worldwide received a first dose of measles vaccine in 2024 and 76% a second, whereas at least 95% coverage with two doses is needed to stop transmission. Routine immunisation coverage in Zambia is reported to have declined from 75% in 2018 to 65% in 2024, a decline the authors link to recurrent outbreaks (Luhanga et al., 2026). Detection is also slow. An evaluation of measles and polio surveillance in Southern Province for 2022 to 2024 found that, on the provincial average, measles cases were identified within 48 hours of symptom onset in only 33% of instances against a target of 80%, while health workers reported using personal funds to buy airtime and internet bundles for reporting (Luhanga et al., 2026). A separate outbreak study from Luapula, Northern and North-Western provinces could verify vaccination status for only 62 of 172 suspected cases, because 110 children (64.0%) had no immunisation card available (Gardner et al., 2026).
+
+## What to remember
+
+Two doses of measles-containing vaccine are recommended for optimal protection (Gardner et al., 2026), and the vaccine is provided free at government health facilities in Zambia (Zambia Monitor, 2026). In the Luapula, Northern and North-Western study, vaccinated children had lower adjusted odds of laboratory-confirmed measles (adjusted odds ratio 0.07, 95% credible interval 0.02 to 0.18). The authors relied on IgG testing, which cannot separate acute infection from earlier immunity, and most children lacked documented status (Gardner et al., 2026). The national figures cover only the first half of 2026 and come from a ministry briefing, while the Southern Province evaluation sampled only a few districts and facilities for its staff survey, so none of these numbers describes the full year. The studies point towards recording vaccine doses and dates on the card and towards faster case detection.
+
+## References
+
+::: {.references-list}
+
+Gardner, P. N., Daka, V., Simusika, P., Azibadighi, W., Chileshe, C., Kamulaza, L., Simwaba, D., & Chilengi, R. (2026). Measles immunoglobulin G positivity and associated factors among suspected cases in three selected Zambian provinces: A Bayesian logistic regression study. *Tropical Medicine and Infectious Disease, 11*(9), Article 248. https://doi.org/10.3390/tropicalmed11090248
+
+Luhanga, H. R. M., Mwenya, F. N., Phiri, A., Simuzingili, P., Habeenzu, C., Zulu, J. E., Sakala, J., Banda, D., & Sinyange, N. (2026). Evaluation of measles and acute flaccid paralysis surveillance systems in Southern Province, Zambia, 2022-2024. *The Health Press, 10*(2), 7-17. https://thp.znphi.co.zm/index.php/thehealthpress/article/download/62/21/292
+
+World Health Organization. (2025, November 28). *Measles deaths down 88% since 2000, but cases surge* [News release]. https://www.who.int/news/item/28-11-2025-measles-deaths-down-88--since-2000--but-cases-surge
+
+Zambia Monitor. (2026, July). *Zambia confirms 119 measles cases, four dead; Western Province worst hit*. https://www.zambiamonitor.com/?p=88789
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
