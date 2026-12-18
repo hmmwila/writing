@@ -1,0 +1,42 @@
+---
+title: "Artemisinin partial resistance is now suspected in Zambia"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-18"
+description: "A candidate Kelch13 mutation, P441L, has placed Zambia on the World Health Organization list of countries with suspected artemisinin partial resistance, although artemisinin-based treatment still works in most patients."
+categories: [malaria, drug-resistance, genomic-surveillance]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">1.39%</span><span class="lab">adjusted national prevalence of the P441L marker in Zambia, 2023 survey</span></div>
+<div class="stat"><span class="num">46 of 98</span><span class="lab">samples carrying P441L at one facility in Chibombo District, Central Province</span></div>
+<div class="stat"><span class="num">10</span><span class="lab">African countries with confirmed (6) or suspected (4) artemisinin partial resistance, Zambia among the suspected</span></div>
+</div>
+
+## What it is
+
+Artemisinin partial resistance is a delay in the clearance of malaria parasites from the blood after treatment with an artemisinin-based combination therapy (ACT), and it is tracked mainly through mutations in the parasite Kelch13 gene (Aranda-Díaz et al., 2026; World Health Organization [WHO], 2026). Zambia treats every patient with uncomplicated malaria with artemether-lumefantrine, so any loss of artemisinin activity bears directly on our first-line care (Aranda-Díaz et al., 2026). The mutation in focus is P441L, which is listed as a candidate marker because the clinical and laboratory evidence linking it to delayed clearance is still limited (Aranda-Díaz et al., 2026; Martinez-Vega et al., 2026).
+
+## Why it matters
+
+A WHO page dated 9 December 2026 lists Zambia, with Kenya, Namibia and Sudan, among the countries where partial resistance is suspected on molecular data alone (WHO, 2026). The Zambian signal comes from a 2023 survey of 61 health facilities across all 10 provinces, which estimated national P441L prevalence at 1.39% (95% confidence interval 0.45 to 3.25%), while 46 of 98 samples at one facility in Chibombo District, Central Province, carried the mutation (Aranda-Díaz et al., 2026). Surveys across the border point the same way, with 7.3% reported in one Angolan municipality and 33% in a Namibian survey (Martinez-Vega et al., 2026). In Rwanda's Northern Province, by comparison, the predicted prevalence of resistance markers rose from under 1% in 2012 to 62% in 2024 (O'Hare, 2026).
+
+## What to remember
+
+A suspected marker is not treatment failure, because partial resistance rarely causes failure while the partner drug stays effective, and WHO asks that confirmed malaria is still treated with ACTs without hesitation (WHO, 2026). The sharper concern lies with the partner drug, as the mdr1 N86 genotype, which is linked to decreased lumefantrine susceptibility, was found in all Zambian samples (Aranda-Díaz et al., 2026). That survey covered only part of one season and therefore cannot show trends. The authors of the southern African perspective call for therapeutic efficacy studies in Angola, Namibia and Zambia, repeat sampling every two years and, in threatened areas, a move away from artemether-lumefantrine (Martinez-Vega et al., 2026). We should keep using the recommended ACT while supporting the studies that will show whether P441L matters clinically.
+
+## References
+
+::: {.references-list}
+
+Aranda-Díaz, A., Mwanza, S., Makhanthisa, T. I., Lauterbach, S. B., De Amaral, F., Chisenga, M., Mangena, B., Routledge, I., Letinić, B., Kasonde, B., Chongwe, G., Mwenda, M. C., Miller, J. M., Hibwato, T., Jacob, C., Hamainza, B., Bwalya, S., Chiwaula, J., Matoba, J., . . . Hawela, M. (2026). *Plasmodium falciparum* genomic surveillance reveals a diversity of Kelch 13 mutations in Zambia. *The American Journal of Tropical Medicine and Hygiene, 115*(5 Suppl), 65-76. https://doi.org/10.4269/ajtmh.25-0110
+
+Martinez-Vega, R., Ishengoma, D. S., & Gosling, R. (2026). Emerging artemisinin partial resistance in southern Africa. *The American Journal of Tropical Medicine and Hygiene, 115*(5 Suppl), 1-4. https://doi.org/10.4269/ajtmh.25-0417
+
+O'Hare, R. (2026). *Artemisinin resistance rising in East Africa: Leaving anti-malarials at risk of failure*. Imperial College London. https://www.imperial.ac.uk/news/articles/2026/artemisinin-resistance-rising-in-east-africa--leaving-anti-malarials-at-risk-of-failure/
+
+World Health Organization. (2026, December 9). *Malaria: Artemisinin partial resistance* [Questions and answers]. https://www.who.int/news-room/questions-and-answers/item/artemisinin-resistance
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
