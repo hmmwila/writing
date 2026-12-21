@@ -1,0 +1,36 @@
+---
+title: "Weekly dihydroartemisinin-piperaquine halves malaria admissions in children with sickle cell anaemia"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-21"
+description: "The H-PRIME trial in eastern Uganda found that weekly dihydroartemisinin-piperaquine cut malaria-associated hospital admissions by more than half compared with monthly sulfadoxine-pyrimethamine in children with sickle cell anaemia."
+categories: [malaria, sickle-cell-disease, clinical-trials]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">0.45</span><span class="lab">rate ratio for malaria-associated admissions (95% CI 0.34 to 0.60)</span></div>
+<div class="stat"><span class="num">7 vs 16</span><span class="lab">malaria admissions per 100 child-years, dihydroartemisinin-piperaquine versus sulfadoxine-pyrimethamine</span></div>
+<div class="stat"><span class="num">1,795</span><span class="lab">children aged 1 to 10 years with sickle cell anaemia who received treatment</span></div>
+</div>
+
+## What it is
+
+H-PRIME is a phase 3, open-label, randomised trial in eastern Uganda that compared weekly dihydroartemisinin-piperaquine with monthly sulfadoxine-pyrimethamine in children aged 1 to 10 years with sickle cell anaemia, who suffer substantial illness and death from malaria across sub-Saharan Africa (Williams et al., 2026). Monthly sulfadoxine-pyrimethamine is often recommended, yet rising antifolate resistance in *Plasmodium falciparum* may weaken it (Williams et al., 2026). In all, 1,795 children received treatment and were followed for a median of 21 months, and the malaria comparison was stopped early for efficacy at the fourth interim analysis (Williams et al., 2026).
+
+## Why it matters
+
+Malaria-associated hospital admissions, the primary outcome, occurred 120 times with dihydroartemisinin-piperaquine and 260 times with sulfadoxine-pyrimethamine, which equals seven against 16 admissions per 100 child-years (Williams et al., 2026). The rate ratio was 0.45 (95% CI 0.34 to 0.60), meaning a rate 55% lower, and all-cause admissions also fell (rate ratio 0.69, 95% CI 0.57 to 0.83). The mortality estimate was lower but imprecise (hazard ratio 0.64, 95% CI 0.34 to 1.19), so the trial gave no clear evidence of a difference in deaths (Williams et al., 2026). A cardiac substudy of 200 children at a single site found no clinically important safety signal, with an adjusted difference of 2 ms (95% CI -3 to 7 ms) in the corrected QT interval at 12 months (Williams et al., 2026).
+
+## What to remember
+
+The authors conclude that the results support a review of malaria chemoprevention policy for these children in malaria-endemic settings, which is a call for review and not a finished guideline (Williams et al., 2026). Several cautions apply, as the trial was open-label and the cardiac substudy ran at one site. Children assigned to both sulfadoxine-pyrimethamine and co-trimoxazole received co-trimoxazole alone, and follow-up of the hydroxyurea and antibiotic randomisations continues (Williams et al., 2026). The data come from Uganda, so we should follow current national guidance in Zambia until the relevant policy bodies have weighed this evidence.
+
+## References
+
+::: {.references-list}
+
+Williams, T. N., Amorut, D., Ongodia, P., Connon, R., Okalebo, C. B., Abeso, J., Alaroker, F., Asio, S., Odiit, A., Kiyaga, C., Muhindo, R., Uyoga, S., Mochamah, G., Nyutu, G., Mogaka, C., Muyinda, A., Abongo, G., Maitland, K., Gibb, D. M., . . . H-PRIME Investigator Group. (2026). Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): A multicentre, open-label, factorial, randomised, phase 3 trial. *The Lancet*. Advance online publication. https://doi.org/10.1016/S0140-6736(26)02410-4
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
