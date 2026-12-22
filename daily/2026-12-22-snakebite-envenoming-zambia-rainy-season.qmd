@@ -1,0 +1,44 @@
+---
+title: "Snakebite in the rains: antivenom access is the weak link in Zambia"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-22"
+description: "Snakebite envenoming peaks in Zambia from November to January, yet a public-sector survey found that few facilities held antivenom and few health workers had been trained to treat bites."
+categories: [snakebite, neglected-tropical-diseases, health-systems]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">435,000 to 580,000</span><span class="lab">snake bites needing treatment each year in Africa</span></div>
+<div class="stat"><span class="num">8.7%</span><span class="lab">of Zambian public-sector health workers surveyed in 2018 who reported antivenom in stock</span></div>
+<div class="stat"><span class="num">16.0%</span><span class="lab">of those health workers who had received training on snakebite treatment</span></div>
+</div>
+
+## What it is
+
+Snakebite envenoming is the illness that follows a bite from a venomous snake. The World Health Organization (WHO) estimates that 5.4 million people are bitten each year, with 1.8 to 2.7 million envenomings and between 81,410 and 137,880 deaths, while amputations and other permanent disabilities occur around three times as often as deaths (WHO, 2026a). In Africa, an estimated 435,000 to 580,000 bites each year need treatment, while high-quality antivenom remains the most effective treatment for most of the effects of venom (WHO, 2026a).
+
+## Why it matters
+
+A survey of public-sector health workers in Zambia, conducted in July 2018, recorded 662 snakebite cases over 12 months in 86 facilities. Most respondents said that bites were commonest from November to January, a period that includes the present weeks (Ooms et al., 2021). Bites were most often linked to farming (64.2%) and walking (60.4%), yet only 16.0% of respondents had been trained on treatment, 8.7% reported antivenom in stock and 51.5% said that it was generally not available (Ooms et al., 2021).
+
+WHO states that antivenoms belong on its Essential Medicines List and in any primary health care package where bites occur. Its strategy aims for a 50% reduction in mortality and disability by 2030 (WHO, 2026a). The supply problem is regional. The authors of a 2019 sub-Saharan Africa plan described a single manufacturer, based in South Africa and without an export policy, so most countries depend on products made overseas (Chippaux et al., 2019). In February 2026, WHO also published its first target product profiles for novel snakebite treatments, covering hospital and pre-hospital use. The products concerned are still in early development or clinical trials (WHO, 2026b).
+
+## What to remember
+
+We should treat a bite as an emergency that needs a facility able to give antivenom, because the Zambian survey points to gaps in stock and training. Chippaux et al. (2019) add that delays are driven partly by reliance on traditional medicine, which makes community messaging as important as supply. The survey is several years old and relied on health worker reports, so current stocks should be confirmed locally (Ooms et al., 2021).
+
+## References
+
+::: {.references-list}
+
+Chippaux, J.-P., Massougbodji, A., & Habib, A. G. (2019). The WHO strategy for prevention and control of snakebite envenoming: A sub-Saharan Africa plan. *Journal of Venomous Animals and Toxins including Tropical Diseases, 25*, Article e20190083. https://doi.org/10.1590/1678-9199-jvatitd-2019-0083
+
+Ooms, G. I., van Oirschot, J., Waldmann, B., von Bernus, S., van den Ham, H. A., Mantel-Teeuwisse, A. K., & Reed, T. (2021). The current state of snakebite care in Kenya, Uganda, and Zambia: Healthcare workers' perspectives and knowledge, and health facilities' treatment capacity. *The American Journal of Tropical Medicine and Hygiene, 104*(2), 774-782. https://doi.org/10.4269/ajtmh.20-1078
+
+World Health Organization. (2026a, September 17). *Snakebite envenoming* [Fact sheet]. https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming
+
+World Health Organization. (2026b, February 27). *New WHO guidance on novel snakebite treatments published*. https://www.who.int/news/item/27-02-2026-new-who-guidance-on-novel-snakebite-treatments-published
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
