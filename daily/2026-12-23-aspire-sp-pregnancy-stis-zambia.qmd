@@ -1,0 +1,40 @@
+---
+title: "Malaria prevention in pregnancy also cleared common sexually transmitted infections in a Zambian trial"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-23"
+description: "The ASPIRE trial in Nchelenge, Zambia, found that sulfadoxine-pyrimethamine cleared most asymptomatic chlamydia, gonorrhoea and trichomoniasis within 28 days, although adding metronidazole did not improve birth outcomes."
+categories: [malaria-in-pregnancy, sexually-transmitted-infections, clinical-trials]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">5,436</span><span class="lab">pregnant women randomised in Nchelenge, Zambia</span></div>
+<div class="stat"><span class="num">98.4%</span><span class="lab">chlamydia clearance at day 28 with sulfadoxine-pyrimethamine alone (60 of 61 women)</span></div>
+<div class="stat"><span class="num">72.1% vs 93.5%</span><span class="lab">malaria clearance at day 28, sulfadoxine-pyrimethamine plus placebo versus dihydroartemisinin-piperaquine plus metronidazole</span></div>
+</div>
+
+## What it is
+
+ASPIRE is a double-blind, three-arm, phase 3 trial that enrolled HIV-negative pregnant women at four clinics in Nchelenge, Zambia, and compared monthly sulfadoxine-pyrimethamine plus placebo, monthly sulfadoxine-pyrimethamine plus metronidazole, and monthly dihydroartemisinin-piperaquine plus metronidazole (Chaponda et al., 2026). The investigators asked whether adding metronidazole would improve pregnancy outcomes where curable sexually transmitted infections (STIs) are common and malaria parasites resist sulfadoxine-pyrimethamine (Chaponda et al., 2026). The authors include colleagues from the National Health Research and Training Institute in Ndola and the Copperbelt University School of Medicine (Chaponda et al., 2026). An earlier observational study of 1,086 Zambian women had already hinted at an association between sulfadoxine-pyrimethamine and fewer infections (London School of Hygiene & Tropical Medicine [LSHTM], 2017).
+
+## Why it matters
+
+Adverse pregnancy or birth outcomes occurred in 16.3% of women given sulfadoxine-pyrimethamine alone, 16.6% with added metronidazole and 16.0% with dihydroartemisinin-piperaquine plus metronidazole, so neither add-on beat the standard drug (Chaponda et al., 2026). The secondary findings were the surprise. Sulfadoxine-pyrimethamine without metronidazole was followed by day-28 clearance of 98.4% of chlamydia, 84.1% of gonorrhoea and 75.0% of trichomoniasis infections, together with 34.3% of bacterial vaginosis (Chaponda et al., 2026). Metronidazole raised clearance of trichomoniasis and bacterial vaginosis, while gonorrhoea clearance stayed near 84% in every arm (Chaponda et al., 2026). Dihydroartemisinin-piperaquine cleared more malaria, yet it was linked to more small-for-gestational-age babies (28.4% against 24.5%; adjusted risk ratio 1.13, 95% CI 1.02 to 1.27) (Chaponda et al., 2026). Sulfadoxine-pyrimethamine costs about US$0.20 per dose and can be given as one supervised dose at an antenatal visit (LSHTM, 2026).
+
+## What to remember
+
+Every woman received an antimalarial regimen, so the trial had no untreated comparison group, and the chlamydia estimate rests on only 61 women (Chaponda et al., 2026). Sulfadoxine-pyrimethamine is not currently recommended as an STI treatment, and the university release notes that direct comparison with existing first-line STI regimens is still needed (LSHTM, 2026). Women who entered the trial with malaria or a curable STI still fared worse after treatment, which points to earlier detection in the first trimester (LSHTM, 2026). We should therefore read the STI findings as a hypothesis for further testing, not as a reason to change practice, and continue to follow national antenatal guidance in Zambia.
+
+## References
+
+::: {.references-list}
+
+Chaponda, M., Gwasupika, J., Hachizovu, S., Nambozi, M., Chaponda, E. B., Chikwanda, E., Mwanza, S., Mulenga, J., Chipunga, M., Daka, V., Mulenga, M., Hunter, P. J., Beleil, T. O., MacIntyre, D. A., Rosca, A. S., Cools, P., Mayaud, P., Ghilardi, L., Bruce, J., . . . Chico, R. M. (2026). Effect of metronidazole plus intermittent preventive treatment of malaria using sulfadoxine-pyrimethamine or dihydroartemisinin-piperaquine on adverse pregnancy outcomes and curable sexually transmitted infections in Zambia (ASPIRE): A three-arm, double-blind, randomised, controlled, phase 3 trial. *The Lancet Global Health*, Article 104102. Advance online publication. https://doi.org/10.1016/j.langlo.2026.104102
+
+London School of Hygiene & Tropical Medicine. (2017, March 2). *First evidence drug used to combat malaria in pregnancy also protects against sexually transmitted infections*. https://www.lshtm.ac.uk/newsevents/news/2017/drug_malaria_pregnancy_protects_against_sti.html
+
+London School of Hygiene & Tropical Medicine. (2026, December 2). *Malaria prevention drug can clear common sexually transmitted infections in 28 days*. https://www.lshtm.ac.uk/newsevents/news/2026/malaria-prevention-drug-can-clear-common-sexually-transmitted-infections-28
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
