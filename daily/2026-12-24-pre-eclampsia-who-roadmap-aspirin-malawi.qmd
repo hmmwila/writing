@@ -1,0 +1,42 @@
+---
+title: "Pre-eclampsia in focus: a new WHO roadmap and a cautionary aspirin trial from Malawi"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-24"
+description: "WHO published a global roadmap for hypertensive disorders of pregnancy in October 2026, while a Malawian trial of aspirin added to calcium found no significant reduction in pre-eclampsia among high-risk women."
+categories: [maternal-health, pre-eclampsia, guidelines]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">16%</span><span class="lab">of maternal deaths worldwide come from hypertensive disorders, about 42,000 deaths in 2023</span></div>
+<div class="stat"><span class="num">3 to 8%</span><span class="lab">of women who give birth are affected by pre-eclampsia</span></div>
+<div class="stat"><span class="num">19.3% vs 12.2%</span><span class="lab">pre-eclampsia with aspirin versus placebo in Blantyre, Malawi (adjusted odds ratio 1.16, 95% CI 0.41 to 3.41)</span></div>
+</div>
+
+## What it is
+
+Pre-eclampsia is a hypertensive disorder of pregnancy, diagnosed from a blood pressure of at least 140/90 mm Hg together with protein in the urine after 20 weeks of gestation, and it affects 3 to 8% of women who give birth worldwide (World Health Organization [WHO], 2026a). It can progress to eclampsia, which involves seizures and can be life-threatening, while hypertensive disorders as a group account for around 16% of maternal deaths, equivalent to about 42,000 deaths in 2023 (WHO, 2026a). In October 2026 WHO published the Global Roadmap for Hypertensive Disorders of Pregnancy 2026 to 2035. It sets out coordinated action across five areas: research and innovation, norms and standards, access to health products, implementation, and advocacy and accountability (WHO, 2026b).
+
+## Why it matters
+
+The roadmap states that deaths from these disorders have declined too slowly over the past three decades (WHO, 2026b). Women and newborns in low- and middle-income countries carry a disproportionate burden because of gaps in access to quality care (WHO, 2026b). WHO also links pre-eclampsia with half a million fetal and newborn deaths every year (WHO, 2026c). Effective tools already exist, since magnesium sulfate injections can reduce the risk of eclampsia by more than half, although their use remains limited in many low-resource settings (WHO, 2026a). WHO further recommends low-dose aspirin for women at high risk, started by 20 weeks or when antenatal care begins, and calcium supplementation where dietary intake is low (WHO, 2026a).
+
+## What to remember
+
+Evidence from our own region shows that a recommended drug does not always demonstrate benefit in a given trial. A pragmatic, double-blind, cluster randomised trial in Blantyre assigned 306 women at high risk to aspirin 150 mg daily or placebo, with all women receiving calcium 1 g daily (Ngwira et al., 2025). Pre-eclampsia occurred in 19.3% (26 of 135) of the aspirin group and 12.2% (16 of 131) of the placebo group, a difference that was not statistically significant (Ngwira et al., 2025). Adherence was 69%, and outcome data were available for 266 women (Ngwira et al., 2025). The sample was small and the confidence interval wide, so this single trial cannot settle the question, and we should read it as a call for larger African studies, not as a reason to withhold aspirin from women who meet the WHO criteria.
+
+## References
+
+::: {.references-list}
+
+Ngwira, M. M., Makris, A., Shanmugalingam, R., Mbotwa, J. L., Mayani, J., Gadama, L. A., & Hennessy, A. (2025). Calcium Aspirin Preeclampsia Early Prevention and Response (CASPER) trial in Blantyre, Malawi: A double-blinded cluster randomized trial. *Hypertension, 82*(8), 1316-1325. https://doi.org/10.1161/HYPERTENSIONAHA.125.24675
+
+World Health Organization. (2026a, October 6). *Pre-eclampsia* [Fact sheet]. https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia
+
+World Health Organization. (2026b, October 7). *Global roadmap for hypertensive disorders of pregnancy from 2026 to 2035 and beyond*. https://www.who.int/publications/i/item/9789240125483
+
+World Health Organization. (2026c, May 5-8). *Global pre-eclampsia summit* [Event page]. https://www.who.int/news-room/events/detail/2026/05/05/default-calendar/global-pre-eclampsia-summit
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
