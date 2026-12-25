@@ -1,0 +1,50 @@
+---
+title: "Hepatitis B at birth: the first dose and the mother's tenofovir"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-25"
+description: "A Lancet Global Health analysis estimates that a timely birth dose plus maternal tenofovir could stop mother-to-child hepatitis B transmission in the WHO African region, and Zambia was named a priority country for birth dose support in 2025."
+categories: [hepatitis-b, maternal-health, immunisation]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">172,000</span><span class="lab">infants estimated to acquire hepatitis B at birth in the WHO African region in 2022, which is 0.4% of livebirths</span></div>
+<div class="stat"><span class="num">6.2%</span><span class="lab">of pregnant women attending antenatal care in the region carry HBsAg (95% CI 5.3 to 7.2)</span></div>
+<div class="stat"><span class="num">17%</span><span class="lab">of babies in the region receive a timely hepatitis B birth dose</span></div>
+</div>
+
+## What it is
+
+Mother-to-child transmission is the most common route of hepatitis B infection in Africa, and two tools can break the chain: a vaccine dose within 24 hours of birth, and tenofovir disoproxil fumarate (TDF) taken by the mother from the second trimester (Africa CDC, 2026). A meta-analysis of 113 studies, covering 190,983 pregnant women, found that 6.2% of women in antenatal care in the WHO African region carry hepatitis B surface antigen (HBsAg). It estimated that 172,000 infants were infected at birth in 2022 (Riches et al., 2025). The 2024 WHO guideline widened access to antiviral prophylaxis in pregnancy (WHO, 2024). TDF is now offered where maternal viral load is at least 200,000 IU/mL or HBeAg is positive, and to every HBsAg-positive pregnant woman where neither test is available (Africa CDC, 2026).
+
+## Why it matters
+
+Timing counts. In cohorts without maternal antiviral treatment, infection occurred in 3.9% of infants given a timely birth dose and 15.5% of unvaccinated infants, while a dose given after 24 hours did not lower the risk compared with the three-dose schedule alone (Riches et al., 2025). The model suggests that 90% birth dose coverage would cut transmission by 43.7%, and adding TDF at 90% coverage would cut it by 86.3%, which meets the WHO elimination target (Riches et al., 2025).
+
+For Zambia, the 2016 population-based survey found HBsAg in 4.1% of women aged 15 to 59 years (Kabore et al., 2023). The 2021 schedule gave vaccine at 6, 10 and 14 weeks without a birth dose (Kabore et al., 2023). The July 2026 WHO and UNICEF estimates carry no birth dose series for Zambia, as they are produced only for countries with a universal policy (WHO & UNICEF, 2026). A Ministry of Health adviser said in 2022 that introduction needed resources and partners (Lusaka Times, 2022), and in 2025 the Coalition for Global Hepatitis Elimination named Zambia its first priority for scale-up support (CGHE, 2025). We did not find an announcement of introduction.
+
+## What to remember
+
+We should read the figures as modelled estimates, because the transmission data come from observational studies and the tenofovir effect was taken from a meta-analysis drawn largely from Asian studies (Riches et al., 2025). The practical package is clear all the same: test every pregnant woman for HBsAg, offer TDF to those who qualify, and vaccinate every newborn within 24 hours, including premature and low birth weight babies (Africa CDC, 2026).
+
+## References
+
+::: {.references-list}
+
+Africa CDC. (2026, July). *Prevention, diagnosis and management of hepatitis B: An operational toolkit for healthcare workers at different levels of care*. Africa Centres for Disease Control and Prevention. https://static1.squarespace.com/static/62bad1edf03b343ca9beb20d/t/6a63ae508477901c84eb56e7/1784917584458/Africa+CDC+hepatitis+B+toolkit_23jul26.pdf
+
+Coalition for Global Hepatitis Elimination. (2025). *Request for proposals: Hepatitis B birth dose (HepB-BD) advocacy in Zambia*. The Task Force for Global Health. <https://www.globalhep.org/sites/default/files/content/news/files/2025-10/2025%20Request%20for%20Proposals%20-%20HepB-BD%20Advocacy%20in%20Zambia%20(Full%20RFP).pdf>
+
+Kabore, H. J., Li, X., Alleman, M. M., Manzengo, C. M., Mumba, M., Biey, J., Paluku, G., Bwaka, A. M., Impouma, B., & Tohme, R. A. (2023). Progress toward hepatitis B control and elimination of mother-to-child transmission of hepatitis B virus: World Health Organization African Region, 2016-2021. *MMWR Morbidity and Mortality Weekly Report, 72*(29), 782-787. https://doi.org/10.15585/mmwr.mm7229a2
+
+Lusaka Times. (2022, December 16). *Ministry of Health to embark on programmes to help curb hepatitis B*. https://www.lusakatimes.com/2022/12/16/ministry-of-health-to-embark-on-programmes-to-help-curb-hepatitis-b/
+
+Riches, N., Henrion, M. Y. R., MacPherson, P., Hahn, C., Kachala, R., Mitchell, T., Murray, D., Mzumara, W., Nkoka, O., Price, A. J., Riches, J., Seery, A., Thom, N., Loarec, A., Lemoine, M., Ndow, G., Shimakawa, Y., Thompson, P., Morgan, C., ... Stockdale, A. J. (2025). Vertical transmission of hepatitis B virus in the WHO African region: A systematic review and meta-analysis. *The Lancet Global Health, 13*(3), e447-e458. https://doi.org/10.1016/S2214-109X(24)00506-0
+
+World Health Organization. (2024, March 29). *WHO publishes new guidelines on hepatitis B* [Departmental update]. https://www.who.int/news/item/29-03-2024-who-publishes-updated-guidelines-on-hepatitis-b
+
+World Health Organization & United Nations Children's Fund. (2026, July 7). *Zambia: WHO and UNICEF estimates of immunization coverage: 2025 revision*. https://data.unicef.org/wp-content/uploads/cp/immunisation/wuenic_zmb.pdf
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
