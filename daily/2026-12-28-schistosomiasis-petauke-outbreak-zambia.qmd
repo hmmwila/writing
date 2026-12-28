@@ -1,0 +1,44 @@
+---
+title: "Bilharzia in Petauke: river contact, late care and no mass treatment"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-28"
+description: "An outbreak investigation in Petauke District linked urogenital schistosomiasis to river water contact in a setting without mass praziquantel treatment, while a Lusaka Province preprint suggests that microscopy understates infection."
+categories: [schistosomiasis, neglected-tropical-diseases, zambia]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">89.7%</span><span class="lab">of Petauke cases reported river water contact, against 10.3% of controls</span></div>
+<div class="stat"><span class="num">44 days</span><span class="lab">median delay in seeking care among those investigated in Petauke</span></div>
+<div class="stat"><span class="num">52.9%</span><span class="lab">PCR prevalence in 208 school-age children in Chongwe and Kafue, against 23.1% by microscopy (preprint)</span></div>
+</div>
+
+## What it is
+
+Urogenital schistosomiasis, also called bilharzia, is a water-borne parasitic disease that children acquire during everyday contact with contaminated fresh water, for example while bathing, swimming or collecting water (Edinburgh Infectious Diseases, 2026). In Zambia the standard treatment, praziquantel, is donated by Merck through the WHO drug donation programme, and it forms the basis of the national control effort (WHO Regional Office for Africa, 2025).
+
+## Why it matters
+
+Investigators from the Zambia National Public Health Institute and the Eastern Provincial Health Office reported that Petauke Urban Health Centre recorded 98 suspected and 50 laboratory-confirmed cases in 2025, compared with 38 suspected and one confirmed case in 2024, which exceeded the epidemic threshold of 53.2 cases by 84.2% (Obrian et al., 2026). Among 39 cases and 78 controls, 97.4% of the cases were male, and river water contact was reported by 89.7% of cases against 10.3% of controls (adjusted odds ratio 43.71; 95% confidence interval 8.80 to 217.20), while no participant had received praziquantel through mass drug administration (Obrian et al., 2026). The median delay in seeking care was 44 days, and 23.1% of confirmed cases had not been treated (Obrian et al., 2026).
+
+A preprint that has not yet been peer reviewed tested 208 school-age children in Chongwe and Kafue districts of Lusaka Province and found schistosome eggs in urine from 23.1% by microscopy but parasite DNA in 52.9% by PCR, a gap the authors link to the low sensitivity of microscopy (Mutengo et al., 2026). PCR prevalence also differed by district, at 73.9% in Chongwe and 28.9% in Kafue (Mutengo et al., 2026). Supply matters as well, because WHO describes ordering and distribution problems in Zambia that have led to stock imbalances, expiry risks and delayed treatment campaigns (WHO Regional Office for Africa, 2025).
+
+## What to remember
+
+The Petauke team recommended emergency mass treatment, treatment of every untreated case, snail surveys at the implicated river sites, targeted risk messages and better access to safe water (Obrian et al., 2026). Younger children need attention too, as a 150 mg dispersible paediatric tablet for those under six was introduced in Uganda in 2025 and in Zimbabwe and Tanzania in 2026, although the launch report does not list Zambia (Edinburgh Infectious Diseases, 2026). The Petauke study covers a single district and carries a wide confidence interval, while the Lusaka findings come from an unreviewed preprint, so we should read both as signals that call for wider surveys (Mutengo et al., 2026; Obrian et al., 2026).
+
+## References
+
+::: {.references-list}
+
+Edinburgh Infectious Diseases. (2026, February 9). *Paediatric treatment for parasitic disease launched in Zimbabwe*. University of Edinburgh. https://edinburgh-infectious-diseases.ed.ac.uk/news/latest-news/paediatric-treatment-for-parasitic-disease-launched-in-zimbabwe
+
+Mutengo, M. M., Mwansa, J., Chisanga, K., Zulu, E., Mulunda, N. R., Muchinga, J., Rodríguez, E., Sánchez, S., Castro, L., Perteguer, M. J., Carmena, D., & Sotillo, J. (2026). *Prevalence and molecular identification of Schistosoma haematobium infection in two peri-urban areas of Lusaka, Zambia: A cross-sectional study* [Preprint]. medRxiv. https://doi.org/10.64898/2026.02.09.26345887
+
+Obrian, S., Jordan, B., Hellen, K., Herbert, L., Abdul, M., Dabwitso, B., & Sinyange, N. (2026). Schistosomiasis outbreak driven by river water contact among children in Petauke District, Eastern Province, Zambia, May 2026. *International Journal of Research and Innovation in Social Science, 10*(10), 5408-5419. https://doi.org/10.47772/IJRISS.2026.101000384
+
+WHO Regional Office for Africa. (2025, July 6). *Strengthening Zambia’s praziquantel supply chain: A joint assessment mission* [News release]. https://www.afro.who.int/countries/zambia/news/strengthening-zambias-praziquantel-supply-chain-joint-assessment-mission
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
