@@ -1,0 +1,40 @@
+---
+title: "WHO publishes new sepsis management guidelines for the first 48 hours of care"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-29"
+description: "WHO released guidelines on the clinical management of sepsis on 11 December 2026, covering adults and children in the first 48 hours of inpatient care with particular attention to resource-limited health systems."
+categories: [sepsis, who-guidelines, critical-care]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">11 million</span><span class="lab">sepsis-related deaths worldwide in data published in 2020, or 20% of all global deaths (WHO)</span></div>
+<div class="stat"><span class="num">20 million</span><span class="lab">sepsis cases in children under 5 years, almost half of the 48.9 million estimated cases (WHO)</span></div>
+<div class="stat"><span class="num">48 hours</span><span class="lab">of inpatient care that the new WHO sepsis recommendations focus on</span></div>
+</div>
+
+## What it is
+
+WHO published its guidelines on the clinical management of sepsis on 11 December 2026, which give evidence-based recommendations for adults and children with sepsis and septic shock during the first 48 hours of inpatient care (WHO, 2026). The recommendations cover intravenous fluid therapy, monitoring and assessment of circulation, vasopressor therapy, blood transfusion and selected adjunctive treatments (WHO, 2026). The panel applied GRADE methods that weigh benefits and harms against resource requirements, feasibility and equity. The work follows Resolution WHA70.7 of the 2017 World Health Assembly, which asked WHO to develop guidelines on the clinical management of sepsis (WHO, 2024).
+
+## Why it matters
+
+WHO estimates, from data published in 2020, that sepsis caused 48.9 million cases and 11 million deaths worldwide, and almost half of the cases, about 20 million, occurred in children under 5 years (WHO, 2024). The 2026 Surviving Sepsis Campaign guideline cites about 49 million cases and 13 million deaths each year, so we should read such figures as approximate, as WHO itself notes the difficulty of collecting reliable population-level data (Prescott et al., 2026; WHO, 2024). The burden is particularly high in low- and middle-income countries, where limited resources and barriers to timely diagnosis and treatment contribute to preventable illness and death (WHO, 2026). WHO states that the new guidelines give particular attention to resource-limited health systems (WHO, 2026).
+
+## What to remember
+
+We summarise only the scope of the WHO guidelines here, so readers should consult the interactive recommendations on MAGICapp and compare them with local ward protocols (WHO, 2026). For adult context, the Surviving Sepsis Campaign 2026 guideline came from a 69-person panel across 23 countries, of whom 38% had practised in a low- or middle-income country (Prescott et al., 2026). It gives a conditional recommendation, based on low-certainty evidence, for at least 30 mL/kg of intravenous crystalloid in the first 3 hours, with frequent reassessment to avoid under- or over-resuscitation. It also notes that earlier trials showing harm from fluids in low-resource settings used far larger volumes, such as a median of 3.5 L in the first 6 hours in SSSP-2, and it advises caution with peripheral vasopressors where frequent monitoring for extravasation is not feasible.
+
+## References
+
+::: {.references-list}
+
+Prescott, H. C., Antonelli, M., Alhazzani, W., Møller, M. H., Alshamsi, F., Azevedo, L. C. P., Belley-Cote, E., De Waele, J., Derde, L., Dionne, J. C., Evans, L., Gershengorn, H. B., Hodgson, C. L., Honarmand, K., Kesecioglu, J., McIntyre, L., Mer, M., Nunnally, M. E., Oczkowski, S. J. W., ... Coopersmith, C. M. (2026). Surviving Sepsis Campaign: International guidelines for management of sepsis and septic shock 2026. *Intensive Care Medicine*. https://doi.org/10.1007/s00134-026-08361-1
+
+WHO. (2024, May 3). *Sepsis* [Fact sheet]. World Health Organization. https://www.who.int/news-room/fact-sheets/detail/sepsis
+
+WHO. (2026, December 11). *WHO guidelines on the clinical management of sepsis*. World Health Organization. https://www.who.int/publications/i/item/9789240127418
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
