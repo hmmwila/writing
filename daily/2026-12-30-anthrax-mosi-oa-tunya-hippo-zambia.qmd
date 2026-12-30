@@ -1,0 +1,40 @@
+---
+title: "Anthrax at the wildlife-human interface: lessons from Mosi-oa-Tunya"
+author: "Mwila Hilton Mwaba"
+date: "2026-12-30"
+description: "A hippopotamus carcass fed to captive lions near Livingstone led to ten probable human anthrax cases and exposed delays in notification and response, together with unsafe carcass practices."
+categories: [anthrax, one-health, zambia]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">10</span><span class="lab">probable human cases linked to one hippopotamus carcass (Mosi-oa-Tunya, 2025)</span></div>
+<div class="stat"><span class="num">6 days</span><span class="lab">from detection to notification, against a target of 1 day</span></div>
+<div class="stat"><span class="num">28%</span><span class="lab">of 25 people interviewed handled sudden-death carcasses with precaution</span></div>
+</div>
+
+## What it is
+
+Anthrax is a zoonosis caused by the spore-forming bacterium *Bacillus anthracis*, which people acquire through skin abrasions, by eating contaminated animal products or by inhaling spores (WHO, 2023). WHO describes the disease as endemic in Zambia, usually occurring between May and January with a peak in October and November (WHO, 2023).
+
+## Why it matters
+
+A dead hippopotamus found in Mosi-oa-Tunya National Park on 30 October 2025 was fed to 36 captive lions at a private game facility the next day, after which seven lions fell ill and three died, a case fatality of 42.9% (Sichalwe et al., 2026). The investigation of 16 to 20 November 2025 confirmed the bacterium in three tissue samples and identified ten probable human cases among people who handled the carcass or ate the meat, nine gastrointestinal and one cutaneous (Sichalwe et al., 2026). The only human wound swab was negative, which the investigators suggest reflects antibiotics given five days earlier, so the human cases rest on epidemiological linkage and not on laboratory confirmation (Sichalwe et al., 2026).
+
+Detection occurred on day 7, as the 7-1-7 target requires, but notification followed 6 days later against a target of one day, and the early response took 10 days against a target of seven (Sichalwe et al., 2026). The investigators named failed One Health information sharing and weak coordination between agencies as the bottlenecks (Sichalwe et al., 2026). Knowledge did not protect people either, as 76% of the 25 respondents had heard of anthrax while 48% reported eating meat from animals that died of unknown cause, although the sample was small and purposively chosen (Sichalwe et al., 2026).
+
+## What to remember
+
+We should neither handle nor eat meat from animals that died suddenly, and we should report such deaths to veterinary authorities while leaving the carcass unopened, because exposure to oxygen allows the bacteria to form spores (WHO, 2023). The investigators cite incineration as the ideal disposal method, with deep burial as the alternative (Sichalwe et al., 2026). For clinicians, specimens should be taken before antibiotics start (Sichalwe et al., 2026), while WHO notes that antibiotics, particularly penicillin, are effective and that prompt treatment can reduce the case fatality rate below 1% (WHO, 2023).
+
+## References
+
+::: {.references-list}
+
+Sichalwe, M., Banda, H., Bwalya, G., Maata, L., Bowa, B., Hazyondo, M. M., Musalo, B., Chibale, C., Mulopa, P., Banda, D., & Sinyange, N. (2026). Epidemiological investigation of an anthrax outbreak at the wildlife-human interface in Mosi-oa-Tunya National Park, Zambia, October-November 2025. *The Health Press, 10*(1), 7-17. https://doi.org/10.65715/thp.v10i1.49
+
+World Health Organization. (2023, December 8). *Anthrax - Zambia* [Disease Outbreak News]. https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON497
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
