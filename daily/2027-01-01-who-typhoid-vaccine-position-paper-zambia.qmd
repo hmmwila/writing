@@ -1,0 +1,38 @@
+---
+title: "WHO updates its typhoid vaccine advice, with clearer guidance on age, boosters and outbreaks"
+author: "Mwila Hilton Mwaba"
+date: "2027-01-01"
+description: "WHO replaced its 2018 typhoid vaccine position paper in August 2026, keeping typhoid conjugate vaccine as the routine choice in endemic countries and adding advice on schedules, boosters and outbreaks."
+categories: [typhoid, vaccines, who-guidelines]
+toc: false
+---
+
+<div class="stat-strip">
+<div class="stat"><span class="num">6.2 million</span><span class="lab">typhoid cases worldwide in 2023, with 72 000 deaths (Global Burden of Disease, cited by WHO)</span></div>
+<div class="stat"><span class="num">12,547</span><span class="lab">estimated typhoid cases in Zambia in 2023, 67% of them in children under 15 years</span></div>
+<div class="stat"><span class="num">78.3%</span><span class="lab">vaccine efficacy through 4.61 years of follow-up in the Malawi trial</span></div>
+</div>
+
+## What it is
+
+WHO replaced its 2018 typhoid vaccine position paper in August 2026 (World Health Organization [WHO], 2026). The new text keeps typhoid conjugate vaccine (TCV) as the product for routine immunisation in typhoid-endemic countries, while it adds clearer advice on age at first dose, boosters and outbreaks. Where incidence is high or very high, where case fatality is high, or where drug-resistant *Salmonella* Typhi is common, the first dose is advised at 9 to 24 months, whereas medium-incidence settings may start from 2 years and may delay to 5 years (WHO, 2026). Catch-up vaccination is recommended at introduction, and children under 15 years are often the target group (WHO, 2026).
+
+## Why it matters
+
+The Global Burden of Disease Study estimated about 6.2 million typhoid cases and 72 000 deaths worldwide in 2023, with the burden concentrated in South Asia and sub-Saharan Africa (WHO, 2026). For Zambia, a Coalition against Typhoid fact sheet that also draws on the Global Burden of Disease study gives 12,547 cases and 221 deaths in 2023, with 67% of cases and 76% of deaths in children under 15 years (Coalition against Typhoid, 2026). These are modelled estimates, so we should not read them as counts of confirmed cases. Multidrug-resistant strains are highly prevalent in parts of sub-Saharan Africa, and WHO expects TCV to help lower resistance while it calls for research to measure that effect (WHO, 2026).
+
+## What to remember
+
+Protection after one dose is strong but uneven. Efficacy held at 78.3% through 4.61 years in Malawi, whereas protection declined over longer periods in Nepal and Bangladesh, especially in children vaccinated young (WHO, 2026). Countries with very high incidence should therefore consider a booster at around 5 years, and other settings should decide from local evidence on waning (WHO, 2026). TCV may be used in pregnancy and breastfeeding, and people living with HIV should receive it, while the live oral Ty21a vaccine should be avoided in pregnancy (WHO, 2026). Vaccination sits alongside safe water, sanitation, food safety and blood culture or PCR surveillance, and it does not replace them, so the schedule for Zambia remains a national decision based on local incidence, case fatality and resistance data (WHO, 2026).
+
+## References
+
+::: {.references-list}
+
+Coalition against Typhoid. (2026). *Potential of typhoid conjugate vaccines in Zambia* [Fact sheet]. https://www.coalitionagainsttyphoid.org/wp-content/uploads/2026/03/Zambia-TCV-Fact-Sheet-Feb2026.pdf
+
+World Health Organization. (2026). Position paper on typhoid vaccines, 2026. *Weekly Epidemiological Record, 101*(32), 166-180. https://www.who.int/publications/i/item/who-wer10132-166-180
+
+:::
+
+Daily Health Brief, a working summary for education, not clinical advice.
